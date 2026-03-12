@@ -1,0 +1,15 @@
+@import "variables.css";
+/* Body */
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Layout */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
